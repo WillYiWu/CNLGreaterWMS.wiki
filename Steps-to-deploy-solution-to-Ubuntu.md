@@ -5,7 +5,7 @@
 * vi .bashrc
 * source .bashrc
 * sudo apt install git
-* git clone https://github.com/Singosgu/GreaterWMS.git
+* git clone https://github.com/WillYiWu/CNLGreaterWMS.git
 * sudo apt install nodejs  
 * sudo apt npm
 * sudo npm install n -g
